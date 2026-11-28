@@ -15,11 +15,19 @@
 ![License](https://img.shields.io/badge/License-Proprietary-555555)
 ![Price](https://img.shields.io/badge/Public_Beta-Free-39805A)
 
-<br><br>
+<br>
 
-<img src="assets/interface-as2.png" width="480" alt="AIIO² AS-2 Application Interface">
+**HEAR THE DIFFERENCE.**
 
-<br><br>
+</div>
+
+https://github.com/user-attachments/assets/d45e3bcb-735d-446f-877f-a0c919630cf2
+
+<div align="center">
+
+*Level-matched A/B comparison. Headphones recommended.*
+
+<br>
 
 [![Download AS-2](https://img.shields.io/badge/DOWNLOAD_AS--2-FREE_BETA-D98B35?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.00-beta-build10019/AS-2-V2.00-BETA-Build10019.zip)
 
