@@ -2,8 +2,8 @@
 AIIO² AUDIO STABILIZER — AS-2
 PROPRIETARY PUBLIC BETA LICENSE
 
-V2.00 Public Beta | Build 10019
-28 November 2026
+V2.10 Public Beta | Build 10025
+30 November 2026
 
 
 Licensor:
