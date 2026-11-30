@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # AIIO² Audio Stabilizer
@@ -9,7 +8,7 @@
 
 *Less Digital. More Music.*
 
-![Version](https://img.shields.io/badge/V2.00-PUBLIC_BETA-D98B35)
+![Version](https://img.shields.io/badge/V2.10-PUBLIC_BETA-D98B35)
 ![Platform](https://img.shields.io/badge/macOS-14%2B-555555)
 ![Architecture](https://img.shields.io/badge/Apple_Silicon-Native-555555)
 ![License](https://img.shields.io/badge/License-Proprietary-555555)
@@ -17,23 +16,17 @@
 
 <br>
 
-**HEAR THE DIFFERENCE.**
+![AS-2 V2.10 Application Interface](assets/interface-as2-v210.png)
 
-</div>
-
-https://github.com/user-attachments/assets/d45e3bcb-735d-446f-877f-a0c919630cf2
-
-<div align="center">
-
-*Level-matched A/B comparison. Headphones recommended.*
+*Actual AS-2 V2.10 BETA application interface.*
 
 <br>
 
-[![Download AS-2](https://img.shields.io/badge/DOWNLOAD_AS--2-FREE_BETA-D98B35?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.00-beta-build10019/AS-2-V2.00-BETA-Build10019.zip)
+[![Download AS-2](https://img.shields.io/badge/DOWNLOAD_AS--2-FREE_BETA-D98B35?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.10-beta-build10025/AS-2-V2.10-BETA-Build10025.zip)
 
-**V2.00 BETA · Build 10019 · macOS 14+ · Apple Silicon**
+**V2.10 BETA · Build 10025 · macOS 14+ · Apple Silicon**
 
-[User Manual (PDF)](https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.00-beta-build10019/AS-2-User-Manual.pdf) · [Installation](#installation) · [Homebrew](#alternative-installation-via-homebrew) · [Release Notes](../../releases/tag/v2.00-beta-build10019)
+[User Manual (PDF)](https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.10-beta-build10025/AS-2-User-Manual.pdf) · [Installation](#installation) · [Homebrew](#alternative-installation-via-homebrew) · [Release Notes](../../releases/tag/v2.10-beta-build10025)
 
 [License](LICENSE.txt) · [Privacy](PRIVACY-NOTICE.txt) · [Bug Reports](../../issues) · [Community](../../discussions) · [Contact](mailto:RonnyK.1980@icloud.com)
 
@@ -43,7 +36,7 @@ https://github.com/user-attachments/assets/d45e3bcb-735d-446f-877f-a0c919630cf2
 
 ## Overview
 
-AIIO² Audio Stabilizer (AS-2) is a dedicated standalone pre-master audio processor for macOS, combining intelligent loudness stabilization, adaptive tempo correction, comprehensive signal analysis and a proprietary analog-inspired sound processing architecture.
+AIIO² Audio Stabilizer (AS-2) is a dedicated standalone pre-master audio processor for macOS, combining intelligent long-term gain stabilization, adaptive analog-inspired sound processing, comprehensive audio monitoring and an interactive pre-master preparation workflow.
 
 Originally developed to address the challenges of AI-generated music, AS-2 is equally intended for conventional and AI-assisted music production.
 
@@ -51,15 +44,17 @@ Its purpose is not to master your music.
 
 **Its purpose is to give your mastering chain a better starting point.**
 
-AS-2 focuses on preserving musical dynamics, improving structural consistency and gently refining unwanted digital sound characteristics.
+AS-2 focuses on preserving musical dynamics, improving structural level consistency and gently refining unwanted digital sound characteristics.
 
 All audio processing takes place locally on your Mac.
+
+No cloud processing. No account. No subscription.
 
 ---
 
 ## Development Philosophy
 
-Even musically impressive productions can contain inconsistent loudness, subtle tempo drift, unstable spectral textures and unpleasant digital harshness.
+Even musically impressive productions can contain inconsistent section levels, unstable spectral textures, metallic artifacts and unpleasant digital harshness.
 
 The development of Audio Stabilizer began with a practical question:
 
@@ -80,6 +75,10 @@ Rather than forcing audio into predefined loudness targets or relying exclusivel
 
 AS-2 deliberately avoids aggressive processing as its primary objective.
 
+Many of the tasks addressed by AS-2 can also be performed manually in a DAW or with dedicated audio plugins.
+
+AS-2 brings these tasks together in a specialized environment designed to make pre-master preparation more convenient, consistent and less time-consuming.
+
 > [!IMPORTANT]
 > AS-2 does not replace your mastering chain and is not intended to do so. Dedicated restoration, corrective EQ, compression, limiting and final loudness decisions remain part of the subsequent production and mastering workflow.
 
@@ -87,26 +86,197 @@ AS-2 deliberately avoids aggressive processing as its primary objective.
 
 ---
 
+## What's New in V2.10
+
+V2.10 introduces a substantially redesigned preparation workflow with greater control, improved visual feedback and more flexible track-specific editing.
+
+### Interactive Workflow Assistant
+
+- Four dedicated workflow stages.
+- Expandable workflow panels.
+- Context-sensitive parameter explanations.
+- Animated processing principle illustrations.
+- Interactive parameter displays.
+- Visual parameter selection indicators.
+
+### Advanced Gain Stabilizer
+
+- Dedicated protection editing mode.
+- Manually adjustable protection areas.
+- Independent CUSTOM protection category.
+- Persistent manual gain and protection edits during reanalysis.
+- Undo/Redo for protection editing.
+- Improved gain correction visualization.
+
+### Analog Reconstruction Engine
+
+- Individually adjustable stereo signature intensity for all four tube profiles.
+- Established harmonic processing architecture preserved.
+
+### Customizable Workspace
+
+- Expanded waveform display.
+- Adjustable waveform appearance.
+- Visible fade curves.
+- Optional virtual rack mounting.
+- Original V2.00 waveform appearance retained as the default.
+
+### Level Check & Export
+
+- Redesigned output analysis workflow.
+- Adjustable True Peak preparation target.
+- Independent export level adjustment.
+- Improved scan validation and export feedback.
+
+### Session Management
+
+- Save and restore track-specific processing sessions.
+- Persistent manual gain and protection edits.
+- Custom user preset management.
+
+Tempo stabilization has been removed to maintain the application's focus on audio refinement and pre-master preparation.
+
+[Complete Release Notes](../../releases/tag/v2.10-beta-build10025)
+
+---
+
 ## Application Interface
-
-![AIIO² AS-2 Application Interface](assets/interface-as2.png)
-
-*Actual AS-2 V2 application interface.*
 
 A hardware-inspired rack interface brings all major processing, monitoring and analysis modules together in a single workspace.
 
-- Interactive waveform and correction curves.
-- Dedicated loudness and tempo stabilization modules.
+- Interactive waveform and gain correction curves.
+- Dedicated Gain Stabilizer.
 - Four independent analog-inspired character processors.
-- Animated processing activity indicators.
-- Configurable spectrum analyzer and stereo field display.
+- Configurable spectrum analyzer.
+- Stereo field visualization.
 - Comprehensive loudness and peak metering.
-- Integrated Pre-Master Check.
-- Factory and user presets.
+- Interactive Workflow Assistant.
+- Integrated Level Check.
+- Custom user presets and session management.
 - Dedicated audio configuration and playback diagnostics.
 - Integrated software updates.
 
-No plugin chains. No complex routing. One dedicated environment for pre-master preparation.
+The interface combines the visual character of studio hardware with the flexibility of modern digital audio processing.
+
+No plugin chains. No complex routing.
+
+One dedicated environment for pre-master preparation.
+
+---
+
+## Interactive Workflow Assistant
+
+AS-2 V2.10 introduces an integrated four-stage Workflow Assistant.
+
+| Stage | Function |
+|---|---|
+| 01 — GAIN STABILIZER | Analyze and refine long-term level consistency |
+| 02 — ANALOG RECONSTRUCTION ENGINE | Refine spectral texture and analog-inspired character |
+| 03 — LEVEL CHECK | Analyze processed output and prepare export headroom |
+| 04 — EXPORT | Configure and render the final pre-master WAV |
+
+Each stage can be expanded to display relevant parameters, explanations and contextual illustrations.
+
+Adjusting a hardware control automatically selects the corresponding parameter context.
+
+Parameters can also be selected directly within expanded workflow panels without changing their values.
+
+The selected parameter is identified by an orange outline.
+
+The Workflow Assistant is designed to help users understand the processing rather than simply follow unexplained automatic recommendations.
+
+Workflow stages remain freely accessible. The user retains control over the processing order and creative decisions.
+
+> [!NOTE]
+> Processing principle illustrations explain conceptual behavior. They are not live audio measurements. Workflow status indicators do not constitute an independent assessment of audio quality.
+
+---
+
+## Gain Stabilizer
+
+The Gain Stabilizer is designed to reduce unwanted long-term level inconsistencies between comparable musical sections.
+
+It is not a conventional compressor, limiter or loudness normalization processor.
+
+Rather than controlling individual transients or forcing the entire track toward a fixed LUFS target, the Gain Stabilizer focuses on sustained increases and decreases in signal level across longer musical passages.
+
+This is particularly useful when different sections of an otherwise consistent production exhibit unintended level differences.
+
+Musical dynamics remain an essential part of the production rather than an obstacle to be eliminated.
+
+### Arrangement Protection
+
+Dedicated arrangement protection helps preserve intentional musical contrasts.
+
+The available protection categories include:
+
+- INTRO
+- OUTRO
+- BREAKS
+- BEATLESS
+- CUSTOM
+
+Each category can be controlled independently.
+
+Short protected passages can smoothly bridge surrounding gain corrections, while longer passages can gradually return toward neutral gain before correction resumes.
+
+Adjustable analysis, correction strength, smoothing, protection and gain limits allow the stabilization behavior to be adapted to individual productions.
+
+Automatic arrangement analysis is heuristic and should always be evaluated in the context of the music.
+
+### Edit Gain
+
+The automatically prepared gain correction can be refined manually.
+
+Features include:
+
+- Editable gain keyframes.
+- Relative and numeric gain adjustments.
+- Keyframe insertion at the playhead.
+- Correction range editing.
+- Smooth transitions.
+- Undo and Redo.
+
+Removing a correction range affects the correction curve, not the underlying audio content.
+
+The gain correction line follows the actual prepared gain map.
+
+### Edit Protection
+
+A dedicated waveform editing mode provides direct control over arrangement protection.
+
+Users can:
+
+- Resize existing protection areas.
+- Move protection areas along the timeline.
+- Delete unwanted protection areas.
+- Create new CUSTOM protection areas.
+- Select overlapping areas using the context menu.
+- Undo and redo protection edits.
+
+Manually created CUSTOM areas are displayed in cyan.
+
+Edited automatic protection areas retain their original category identity.
+
+Overlapping active protection areas are combined within the gain-planning architecture rather than applying multiple additive protection corrections.
+
+Disabling a protection category removes its active contribution without deleting the associated areas.
+
+### Reanalyze
+
+Reanalyzing the current source refreshes the automatic analysis while preserving track-specific manual gain and protection edits.
+
+Previously deleted automatic protection areas remain recorded rather than being deliberately recreated during reanalysis.
+
+Automatic protection overrides are associated with category and source-time information.
+
+Importing a different audio source clears source-specific protection edits.
+
+### Gain Stabilizer Bypass
+
+The Gain Stabilizer can be bypassed independently of the Analog Reconstruction Engine.
+
+Bypassing the module removes its active automatic correction and manual gain edits from the signal path without deleting the saved editing information.
 
 ---
 
@@ -184,6 +354,8 @@ This approach is particularly relevant when unwanted digital textures are embedd
 
 SILK aims to achieve a smoother and more pleasant upper register without unnecessarily stripping the identity of percussion, harmonics or ambience.
 
+Depending on the material, gentle spectral refinement before mastering may reduce the need for aggressive subsequent high-frequency attenuation.
+
 SILK does not reconstruct missing audio information and cannot perfectly distinguish unwanted artifacts from musical detail.
 
 ### TUBE
@@ -204,6 +376,21 @@ Four distinct listening signatures are available:
 The processing incorporates dynamic saturation, shared stereo energy behavior, sag-inspired response and profile-dependent stereo presentation.
 
 These profiles are original digital interpretations, not measured reproductions of specific physical hardware units.
+
+### Adjustable Tube Stereo Signatures
+
+V2.10 introduces individual stereo signature intensity controls for each tube profile through the service settings.
+
+- Adjustment range: 0–200%.
+- Default intensity: 100%.
+- Independent settings for all four tube profiles.
+- Settings can be retained in presets and sessions.
+
+At 100%, the established stereo signature is preserved.
+
+At 0%, the additional profile-specific stereo contribution is removed while the harmonic processing remains active.
+
+The stereo signature intensity does not replace the TUBE processing amount.
 
 ### Processing Architecture
 
@@ -227,60 +414,42 @@ Specialized spectral denoising and restoration remain valuable when dealing with
 
 ---
 
-## Loudness Stabilizer
+## Waveform Workspace
 
-Unlike conventional loudness normalization or dynamic range compression, the Loudness Stabilizer is designed to reduce unwanted long-term level inconsistencies between comparable musical sections.
+The expanded waveform workspace provides a central environment for analyzing and editing the loaded track.
 
-It does not force the entire track toward a fixed LUFS target.
+### Signal Visualization
 
-Dedicated arrangement protection helps preserve intentional musical contrasts, including:
+- Original waveform.
+- BASE waveform predicting gain processing before ARE.
+- Prepared gain correction curve.
+- Arrangement protection areas.
+- Manually edited protection areas.
+- Fade-in and fade-out curves.
+- Playhead and seek controls.
 
-- Introductions.
-- Outros.
-- Breaks.
-- Beatless sections.
+BASE represents the prepared gain-processing stage.
 
-Short protected passages can smoothly bridge surrounding gain corrections, while longer passages can gradually return toward neutral gain before correction resumes.
+It is not a measurement of the complete ARE-processed output.
 
-Loudness stabilization remains available for predominantly beatless material.
+### Waveform Appearance
 
-Adjustable analysis, correction, smoothing, protection and gain limits allow the stabilization behavior to be adapted to individual productions.
+The waveform display can be customized independently of audio processing.
 
-Musical dynamics remain an essential part of the production rather than an obstacle to be eliminated.
+Available settings include:
 
----
+- Waveform colors.
+- Transparency.
+- Visual smoothing.
+- Waveform height.
+- Curve thickness.
+- Display visibility.
 
-## BPM Stabilizer
+The original V2.00 waveform appearance is retained as the default.
 
-Designed to address subtle tempo drift and unwanted timing inconsistencies while retaining musical movement.
+A dedicated restore option returns the waveform display to its original appearance.
 
-- Automatic tempo analysis.
-- BPM detection coverage displayed as a percentage.
-- Automatic or manually selected target BPM.
-- Automatic target initialization from detected track tempo.
-- Target adjustment within ±8% of the detected tempo.
-- Adjustable correction strength.
-- Tempo smoothing.
-- Groove-related smoothing controls.
-- Transient handling.
-- Optional pitch preservation.
-- Manual timing curve editing.
-
-BPM DETECTION indicates the estimated proportion of the track with usable local tempo estimates.
-
-| Detection coverage | Status |
-|---|---|
-| Below 40% | Insufficient coverage; automatic correction paused |
-| 40% to below 60% | Partial coverage; review carefully |
-| 60–100% | Greater coverage; musical verification still recommended |
-
-The percentage does not represent a probability that the detected BPM is correct.
-
-The BPM Stabilizer is not intended to quantize every musical event to a rigid timing grid.
-
-Its purpose is to improve long-term tempo consistency while respecting the musical characteristics of the performance.
-
-Tempo and arrangement detection remain heuristic.
+Waveform appearance settings do not alter the underlying audio signal or exported WAV.
 
 ---
 
@@ -294,67 +463,58 @@ AS-2 provides an integrated environment for evaluating both the original and pro
 - Stereo correlation analysis.
 - Momentary and short-term LUFS.
 - Playback-integrated loudness.
-- True-peak metering and peak hold.
+- True Peak metering and peak hold.
 - Peak and RMS metering.
-- Interactive signal visualization.
-- Editable gain and timing curves.
+- Interactive waveform visualization.
 - Configurable meter visibility and response.
 - Level-matched A/B monitoring.
 
 Monitoring tools allow processing decisions to be evaluated both visually and by listening.
 
-### Manual Curve Editing
-
-Gain and timing corrections can be refined manually using editable keyframes.
-
-- Neutral keyframe insertion.
-- Relative keyframe adjustment.
-- Numeric editing.
-- Add at Playhead.
-- Independent gain and timing correction masks.
-- Smooth transitions around removed correction ranges.
-- Undo and Redo.
-
-Removing a correction range affects the correction curve, not the underlying audio content.
-
 ### Direct A/B Monitoring
 
-PROCESSED and UNPROCESSED monitoring allows comparison at corresponding musical positions without restarting Core Audio.
+PROCESSED and UNPROCESSED monitoring allows comparison at corresponding musical positions.
 
-The original signal remains unchanged.
+The original source remains unchanged.
 
-The processed signal follows the tempo correction map, while the original plays at its native rate.
+Audio timing is preserved.
 
 ### MATCH
 
-The MATCH function compensates perceived loudness differences during monitoring.
+The MATCH function is designed to compensate for loudness differences during monitoring.
 
-It also compensates the fixed final OUTPUT gain offset, including changes made through Pre-Master Check APPLY.
+This allows processing decisions to be evaluated without being unnecessarily influenced by changes in perceived volume.
 
-This allows processing decisions to be evaluated without being unnecessarily influenced by output gain differences.
+MATCH is a monitoring function and does not change the exported audio.
 
-**MATCH affects monitoring only. It never changes the exported WAV.**
+### Playback vs. Export Level
+
+The final export level adjustment is independent of the listening level.
+
+Changes made through the Level Check export adjustment do not directly alter the playback level.
+
+This allows the user to continue evaluating the processed signal without being distracted by final headroom preparation.
 
 ---
 
 ## Streaming Audio Architecture
 
-AS-2 introduces a fundamentally redesigned internal audio processing architecture.
+AS-2 uses persistent, block-based streaming DSP.
 
-Rather than repeatedly recalculating extensive portions of the track, AS-2 uses persistent, block-based streaming DSP.
-
-Loudness and tempo correction curves are prepared in advance. The audio signal is then processed continuously through the active processing stages.
+Rather than repeatedly recalculating extensive portions of the track, gain correction maps are prepared in advance and the audio signal is processed continuously through the active processing stages.
 
 The architecture incorporates:
 
 - Persistent DSP processing states.
-- Prepared loudness and tempo correction maps.
+- Prepared gain correction maps.
 - Bounded processing look-ahead.
 - Reusable spectral processing resources.
 - Persistent filter and oversampling histories.
 - Shared processing architecture for playback, export and output scanning.
 
-The redesigned architecture is intended to improve processing efficiency and responsiveness while preserving the established ARE sound character.
+Protection editing is integrated into the gain-planning architecture without adding protection calculations to the real-time audio callback.
+
+Completed editing gestures trigger the preparation of updated correction maps.
 
 ### Audio Options
 
@@ -375,44 +535,80 @@ AS-2 prioritizes audio preparation and stable monitoring over ultra-low-latency 
 
 ---
 
-## Pre-Master Check
+## Level Check
 
-A dedicated analysis system evaluates the original mix or processed output before export.
+LEVEL CHECK is the integrated technical output analysis and headroom preparation stage.
 
-The Pre-Master Check focuses on:
+It is designed to evaluate the processed signal before export.
+
+The analysis focuses on:
 
 - Available headroom.
-- Maximum estimated true-peak level.
-- Typical signal peaks.
-- Potential overload conditions.
-- Mono compatibility.
-- Output gain recommendations.
+- Maximum estimated True Peak level.
+- Sample peak overload conditions.
+- True Peak overload conditions.
+- Stereo correlation and potential mono compatibility issues.
+- Final export level preparation.
 
-Processed output analysis includes the selected export sample rate.
+The output scan includes active audio processing, fades and conversion to the selected export sample rate.
 
-The integrated output gain recommendation targets a maximum estimated true-peak level of **−6 dBTP**, providing a consistent preparation target for subsequent mastering.
+The scan takes place before final integer quantization and dithering.
 
-APPLY adjusts the absolute final OUTPUT gain and updates the existing peak measurements accordingly.
+### Adjustable True Peak Target
 
-It is not a limiter or an independent new scan.
+| Parameter | Specification |
+|---|---|
+| Default target | −6 dBTP |
+| Adjustable range | −24 to −0.1 dBTP |
+| Adjustment method | Constant final export gain |
 
-### Recommended Final Workflow
+The default −6 dBTP target provides a practical starting point for subsequent mastering.
 
-1. Complete all stabilization and ARE processing.
-2. Finish fades and select the export sample rate.
-3. Select SCAN OUTPUT.
-4. Run SCAN and review the findings.
-5. Press APPLY when appropriate.
-6. Export WAV.
+It is not a universal mastering requirement or final release loudness target.
 
-**SCAN OUTPUT → APPLY → EXPORT**
+### APPLY
 
-> [!IMPORTANT]
-> Perform the final output scan after all processing and export settings have been finalized. MATCH compensates final output gain changes during monitoring, so perceived playback loudness is not a reliable indicator of exported headroom.
+After a valid output scan, APPLY determines the final export gain required for the selected True Peak preparation target.
 
-Changes to relevant processing or export settings require a fresh output scan.
+APPLY is not a limiter, compressor or dynamic audio processor.
 
-The −6 dBTP preparation target is not a final release loudness target or a universal mastering requirement.
+It uses the existing scan information to calculate a constant gain adjustment.
+
+The exported signal is rendered and its peak level is evaluated again during the export process.
+
+### Scan Validation
+
+Relevant changes to the processing configuration invalidate the previous output scan.
+
+These include:
+
+- Gain Stabilizer adjustments.
+- Manual gain edits.
+- Protection changes.
+- ARE processing changes.
+- Tube stereo signature changes.
+- Fade changes.
+- Export sample rate changes.
+
+Visual appearance and monitoring adjustments do not invalidate the output scan.
+
+Changes to the selected True Peak target can be applied using valid existing scan information.
+
+### LEVEL OFF
+
+Final export level adjustment can be disabled.
+
+A valid output scan remains necessary before export.
+
+This allows the processed signal to be exported without automatic final headroom adjustment.
+
+### Important
+
+The Level Check provides technical information to support user decisions.
+
+A green workflow status does not guarantee that the audio is free from clipping, phase issues, audible artifacts or other production problems.
+
+Always review the displayed findings and verify the exported audio by listening.
 
 ---
 
@@ -426,29 +622,129 @@ The −6 dBTP preparation target is not a final release loudness target or a uni
 | Sample rate | Original or selectable |
 | Selectable sample rates | 44.1–192 kHz |
 | Dithering | Optional TPDF for integer PCM |
-| Output gain | −24 to +12 dB |
+| Export level | Adjustable True Peak preparation |
 | Fade-in / Fade-out | Adjustable |
 | Fade characteristics | Multiple selectable curves |
 | Metadata | Optional clean tags |
 | Export destination | User-selectable |
+| Session export | Optional session sidecar |
+
+Export summaries provide information about the applied processing configuration, including CUSTOM protection status and manual protection records.
 
 The original source file is never overwritten.
 
-OUTPUT resets to 0 dB after each successful new audio import.
-
-The exported audio is intended for further mastering or other subsequent production stages.
+The exported WAV is intended for further mastering or other subsequent production stages.
 
 ---
 
-## Production Workflow
+## Presets & Session Management
+
+AS-2 distinguishes between reusable processing presets and track-specific sessions.
+
+### User Presets
+
+User presets allow preferred processing configurations to be saved and recalled.
+
+They are intended for settings that can be reused across multiple productions.
+
+Track-specific gain edits and source-time protection edits are not stored as reusable preset data.
+
+A NEUTRAL configuration provides a clean starting point.
+
+### Session Files
+
+AS-2 session files use the `.as2session` extension.
+
+They allow track-specific processing information to be saved and restored.
+
+Session data may include:
+
+- Gain Stabilizer settings.
+- Manual gain edits.
+- Manual protection areas.
+- Automatic protection overrides.
+- Protection deletion records.
+- ARE configuration.
+- Tube stereo signature settings.
+- Fade and export settings.
+- Source identification information.
+
+Session files do not contain embedded source audio.
+
+The original audio file must therefore remain available separately.
+
+### Session Restoration
+
+Complete session restoration can recover source-specific editing information for the associated track.
+
+Settings-only session import does not copy source-time protection edits.
+
+A fresh output scan is required after session restoration.
+
+Earlier session files without the newly introduced protection records remain readable.
+
+---
+
+## Service Settings
+
+Additional technical and visual configuration options are available through the service interface.
+
+These include:
+
+- Audio configuration.
+- Playback diagnostics.
+- Playback recovery controls.
+- Meter configuration.
+- Tube stereo signature intensity.
+- Virtual Rack Mount.
+
+### Virtual Rack Mount
+
+The optional Virtual Rack Mount introduces decorative hardware-inspired mounting rails, mounting holes and blank rack panels.
+
+It is enabled by default and uses surplus window space.
+
+The feature is purely visual.
+
+It does not change audio processing, routing, export quality or processing settings.
+
+The preference is stored independently of presets and track-specific sessions.
+
+---
+
+## Recommended Production Workflow
 
 A typical AI-assisted music production workflow:
 
 **Generated stereo mix → AS-2 → Pre-master WAV → Mastering chain**
 
-AS-2 can also be used before stem separation if the complete stereo mix exhibits unwanted loudness or tempo drift.
+### 01 — GAIN STABILIZER
 
-For conventional productions with stable timing and dynamics, the stabilizers can be bypassed and the ARE used independently.
+Load the original audio, review the automatic gain analysis and refine the correction where necessary.
+
+Review arrangement protection and create additional CUSTOM areas when appropriate.
+
+### 02 — ANALOG RECONSTRUCTION ENGINE
+
+Adjust VELVET, SATIN, SILK and TUBE to suit the source material.
+
+Use PROCESSED / UNPROCESSED comparison and MATCH to evaluate the effect by listening.
+
+### 03 — LEVEL CHECK
+
+Finalize fades and select the intended export sample rate.
+
+Scan the processed output, review the findings and apply the desired headroom adjustment if appropriate.
+
+### 04 — EXPORT
+
+Select the WAV format, bit depth, dithering and export destination.
+
+Export the prepared audio and optionally save the corresponding session.
+
+Continue with your preferred mastering chain.
+
+For conventional productions with stable section levels, the Gain Stabilizer can be bypassed and the ARE used independently.
 
 AS-2 does not include:
 
@@ -471,7 +767,6 @@ These remain separate creative and technical decisions within the wider producti
 | Processor | Apple Silicon |
 | Architecture | Native ARM64 |
 | Application type | Standalone |
-| Designed display workspace | 1440 × 960 logical points |
 | Input | Stereo audio |
 | Supported source rates | 8–384 kHz |
 | Supported input includes | WAV, AIFF, FLAC |
@@ -481,19 +776,17 @@ These remain separate creative and technical decisions within the wider producti
 
 Intel Macs, Windows and Linux are not currently supported.
 
-Display scaling or an external monitor may be necessary on smaller MacBook displays.
+Display scaling or an external monitor may be useful depending on the available display workspace.
 
 ### Apple Silicon Compatibility
 
 AS-2 is designed for native Apple Silicon operation.
 
-On the first AS-2 startup on M1-family Macs, the application initializes the output buffer to 1024 samples and the processing buffer to Large.
-
-Subsequent user preferences are retained.
-
-**Real-world performance validation on M1-family Macs is still pending.**
-
 Playback performance may vary with processor generation, sample rate, active processing modules, audio device and available system resources.
+
+Larger processing and output buffers may improve playback stability on slower systems.
+
+**Real-world performance validation on M1-family Macs remains pending.**
 
 No universal minimum RAM requirement has been validated.
 
@@ -501,7 +794,7 @@ No universal minimum RAM requirement has been validated.
 
 ## Free Public Beta
 
-### AS-2 V2.00 BETA — Build 10019
+### AS-2 V2.10 BETA — Build 10025
 
 AIIO² Audio Stabilizer is currently provided free of charge under its proprietary beta license.
 
@@ -528,19 +821,27 @@ Future versions may be offered under different licensing terms.
 
 <div align="center">
 
-[![Download AS-2](https://img.shields.io/badge/DOWNLOAD_AS--2-FREE_BETA-D98B35?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.00-beta-build10019/AS-2-V2.00-BETA-Build10019.zip)
+[![Download AS-2](https://img.shields.io/badge/DOWNLOAD_AS--2-FREE_BETA-D98B35?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.10-beta-build10025/AS-2-V2.10-BETA-Build10025.zip)
 
-**V2.00 PUBLIC BETA**
+**V2.10 PUBLIC BETA**
 
-macOS 14+ · Apple Silicon · Build 10019
+macOS 14+ · Apple Silicon · Build 10025
 
-[User Manual (PDF)](https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.00-beta-build10019/AS-2-User-Manual.pdf) · [All Releases](../../releases)
+[User Manual (PDF)](https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.10-beta-build10025/AS-2-User-Manual.pdf) · [All Releases](../../releases)
 
 </div>
 
 The release ZIP contains AS-2.app.
 
 The User Manual is available as a separate PDF download.
+
+### SHA-256
+
+Official Build 10025 release archive:
+
+```text
+6e28f60ca26300a01553080972153b99ba34e7ee1211cfcf9d430cbb7597d6ee
+```
 
 ---
 
@@ -553,18 +854,17 @@ The User Manual is available as a separate PDF download.
 
 No additional installation software, account registration or online activation is required.
 
-### Updating from AS-1
+### Updating an Existing Installation
 
-AS-1 is now AS-2.
+1. Quit AS-1 or AS-2.
+2. Back up your existing application.
+3. Download and extract the current AS-2 release.
+4. Replace the previous application in your Applications folder.
+5. Launch AS-2 and review AUDIO OPTIONS.
 
-The application retains its existing bundle identifier so compatible preferences and presets can remain available.
+AS-2 retains its existing bundle identifier.
 
-1. Quit AS-1.
-2. Back up your existing AS-1.app.
-3. Remove the old application from the Applications folder.
-4. Download and extract the current AS-2 release.
-5. Move AS-2.app to Applications.
-6. Launch AS-2 and review AUDIO OPTIONS.
+Review existing presets and processing settings after updating, as earlier versions may contain settings for features that are no longer available.
 
 Homebrew-managed installations should be updated through Homebrew instead.
 
@@ -677,28 +977,35 @@ Homebrew users should continue updating through Homebrew.
 
 ## Documentation
 
-The comprehensive 33-page English User Manual has been updated for AS-2 V2.00 BETA — Build 10019.
+The English User Manual has been updated for AS-2 V2.10 BETA — Build 10025.
 
-It covers:
+It provides documentation for the application interface, processing architecture, editing tools and recommended preparation workflow.
+
+Topics include:
 
 - Product philosophy.
 - Installation and compatibility.
 - Quick-start workflow.
-- Complete interface overview.
-- Loudness and BPM stabilization.
-- Gain and timing curve editing.
+- Interface overview.
+- Interactive Workflow Assistant.
+- Gain Stabilizer.
+- Manual gain editing.
+- Arrangement protection.
+- CUSTOM protection areas.
 - Analog Reconstruction Engine.
-- Streaming audio architecture.
+- Waveform workspace.
+- Audio analysis and monitoring.
 - Playback and MATCH.
 - Audio options and diagnostics.
-- Pre-Master Check.
-- Export settings.
+- Level Check.
+- Audio export.
+- Presets and session management.
+- Service settings.
 - Software updates and privacy.
-- Troubleshooting and technical specifications.
 
 <div align="center">
 
-[![User Manual](https://img.shields.io/badge/USER_MANUAL-PDF-D98B35?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.00-beta-build10019/AS-2-User-Manual.pdf)
+[![User Manual](https://img.shields.io/badge/USER_MANUAL-PDF-D98B35?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.10-beta-build10025/AS-2-User-Manual.pdf)
 
 </div>
 
@@ -708,52 +1015,53 @@ It covers:
 
 AS-2 represents the second generation of AIIO² Audio Stabilizer, previously distributed as AS-1.
 
-V2 introduces persistent streaming DSP, refined monitoring, updated processing controls, new branding and integrated software updates.
+| Version | Build | Major changes |
+|---|---|---|
+| V2.10 BETA | 10025 | Interactive workflow, advanced gain and protection editing, session management and redesigned Level Check |
+| V2.00 BETA | 10019 | Persistent streaming DSP, redesigned monitoring, AS-2 branding and integrated updates |
+| V1.01 BETA | 10010 | AS-1 improvements and maintenance |
+| V1.00 BETA | — | Initial public release |
 
 Detailed changes and historical releases are available separately.
 
-[Current Release Notes](../../releases/tag/v2.00-beta-build10019) · [Complete Release History](../../releases)
+[Current Release Notes](../../releases/tag/v2.10-beta-build10025) · [Complete Release History](../../releases)
 
 ---
 
 ## Quality Assurance & Beta Limitations
 
-Targeted development tests for Build 10019 included output gain changes, MATCH compensation, combined ARE and BPM processing and offline export comparisons.
+Targeted development verification for Build 10025 includes:
 
-No buffer underruns were observed in the documented targeted test runs.
+- 78 automated assertions covering protection editing, persistence, reanalysis, Undo/Redo, session handling and scan invalidation.
+- 16 deterministic offline PCM references matched Build 10024 byte-for-byte when no manual protection edits were active.
+- Live-worker and offline sample comparisons with edited gain maps.
+- Output scanning, export level adjustment and WAV export tests.
+- Sample rate conversion and session sidecar verification.
+- Strict ad hoc application signature verification.
+- Targeted interface snapshot reviews.
 
-Sixteen offline render comparisons remained byte-identical to the preceding development baseline.
+The documented audio comparisons include multiple sample rates, all four tube profiles, positive and negative SATIN settings, module bypass configurations, fades and gain keys.
 
-These results apply to the executed test scenarios and do not establish universal hardware compatibility.
+No buffer underruns were reported by the workers in the documented targeted comparison tests.
 
-The following distribution and functional checks have also been successfully completed on Apple M4 hardware:
+These results apply only to the executed test scenarios and do not establish universal hardware compatibility.
 
-- Homebrew release detection.
-- Official release download and SHA-256 verification.
-- Clean Homebrew installation.
-- Installed build number verification.
-- Strict application signature verification.
-- Successful application launch.
-- Successful audio export.
-- Integrated update check against the public update manifest.
-
-Current limitations include:
+### Current Limitations
 
 - Apple Silicon only.
 - Standalone application, not an AU or VST plugin.
-- Heuristic tempo and arrangement detection.
-- Possible pitch-preservation artifacts.
-- Potential differences between preview and offline export, particularly after seeking.
+- Heuristic arrangement detection.
 - Hardware-dependent real-time processing performance.
 - Increased monitoring latency with larger buffers.
+- Potential differences between preview and offline export, particularly around playback initialization and seeking.
 - No independently certified metering suite.
 - No guaranteed artifact removal.
 - No final-stage mastering processors.
 - Ad hoc signing without Apple notarization.
 
-Real-world M1-family testing and comprehensive compatibility verification remain outstanding.
+Physical M1-device testing, subjective listening tests with real music for this build and extended multi-hour playback stress testing have not been completed as part of the documented Build 10025 verification.
 
-A direct Homebrew upgrade from an intact AS-1 installation and the integrated download of a future release have not yet been verified.
+Comprehensive hardware compatibility validation remains outstanding.
 
 ---
 
@@ -769,7 +1077,11 @@ AS-2 does not require:
 - Online activation.
 - A subscription.
 
-Processing preferences, preset names and audio configuration may be stored locally.
+Processing preferences, preset names, waveform appearance, interface settings and audio configuration may be stored locally.
+
+User-created session files may contain track-specific processing settings, source identification information and manual editing data.
+
+Session files do not contain embedded source audio.
 
 Playback diagnostics are saved as local files and are only shared if the user chooses to send them.
 
@@ -781,7 +1093,9 @@ GitHub receives ordinary technical connection information when these services ar
 
 Audio processing remains available offline.
 
-The application does not include a built-in audio-upload or device-identifier telemetry function. Runtime network behavior has not been independently audited.
+The application does not include built-in usage analytics, audio-upload telemetry or device-identifier tracking.
+
+Runtime network behavior has not been independently audited.
 
 Homebrew is an optional third-party package management tool with its own privacy and analytics policies.
 
@@ -797,7 +1111,7 @@ Audio Stabilizer is an independently developed audio software project.
 
 Constructive feedback, listening experiences, compatibility reports and bug reports are welcome.
 
-Special thanks to the early beta testers whose feedback helped shape the new AS-2 architecture.
+Special thanks to the early beta testers whose feedback helped shape the AS-2 architecture and the V2.10 workflow.
 
 ### Bug Reports
 
