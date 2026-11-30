@@ -1,9 +1,8 @@
-
 AIIO² AUDIO STABILIZER — AS-2
 PRIVACY NOTICE
 
-Effective: November 28, 2026
-Version: V2.00 BETA — Build 10019
+Effective: November 30, 2026
+Version: V2.10 BETA — Build 10025
 
 1. LOCAL AUDIO PROCESSING
 
@@ -16,8 +15,20 @@ activation is required.
 2. LOCALLY STORED INFORMATION
 
 The application may store processing preferences, user
-presets, audio configuration and update preferences
-locally on the user's Mac.
+presets, audio configuration, waveform appearance,
+interface settings, service settings and update
+preferences locally on the user's Mac.
+
+User-created AS-2 session files (.as2session) may contain
+track-specific processing settings, manual gain edits,
+protection areas, source identification information
+and export configuration.
+
+Session files do not contain embedded source audio.
+
+Session files and exported audio are saved locally
+to user-selected destinations and are not automatically
+transmitted to the developer or external services.
 
 3. SOFTWARE UPDATE CHECKS
 
@@ -33,8 +44,9 @@ When checking for updates or downloading a release,
 GitHub may receive standard technical connection
 information, including the user's IP address.
 
-Audio content, processing settings and user presets
-are not transmitted as part of the update check.
+Audio content, processing settings, session files
+and user presets are not transmitted as part of
+the update check.
 
 Updates are not installed automatically.
 
@@ -54,7 +66,7 @@ device-identifier tracking or audio-upload telemetry.
 6. OFFLINE OPERATION
 
 An internet connection is not required for audio
-processing, analysis or export.
+processing, analysis, session management or export.
 
 7. THIRD-PARTY SERVICES
 
