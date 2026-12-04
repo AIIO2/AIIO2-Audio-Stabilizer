@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2.10 BETA",
-  "build": 10025,
+  "version": "2.11 BETA",
+  "build": 10026,
   "channel": "beta",
   "minimumMacOS": "14.0",
   "architecture": "arm64",
-  "downloadURL": "https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.10-beta-build10025/AS-2-V2.10-BETA-Build10025.zip",
-  "releaseNotesURL": "https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/tag/v2.10-beta-build10025"
+  "downloadURL": "https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.11-beta-build10026/AS-2-V2.11-BETA-Build10026.zip",
+  "releaseNotesURL": "https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/tag/v2.11-beta-build10026"
 }
